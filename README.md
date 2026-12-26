@@ -1,4 +1,6 @@
-Research intern at [Safran](https://www.safran-group.com/), working on self-supervised learning for vision. I look at what masked autoencoders learn by filling in missing image patches.
+# Iliès Chenene
+
+Research intern at [Safran](https://www.safran-group.com/), working on data selection for self-supervised pretraining of vision models.
 
 Open to a research internship from April 2027.
 
