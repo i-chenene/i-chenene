@@ -5,7 +5,7 @@ Research intern at [Safran](https://www.safran-group.com/), working on data sele
 Open to a research internship from April 2027.
 
 **Projects:**
-- [Constrained-Math](https://github.com/i-chenene/constrained-math): can a model read a maths problem in French and write the equation I'd use to solve it?
+- [Constrained-Math](https://github.com/i-chenene/constrained-math): I fine-tune Qwen2.5-Math-7B-Instruct with LoRA and constrained GRPO to turn French maths problems into equations, on a dataset I built from 2,792 past exam papers
 - [FiLM-VQA](https://github.com/i-chenene/FiLM-VQA): a PyTorch implementation of [FiLM](https://arxiv.org/abs/1709.07871), a model that answers questions about an image
 - [Facial emotion recognition](https://github.com/i-chenene/emotion-recognition): a CNN trained from scratch on FER2013, with a live webcam demo
 
