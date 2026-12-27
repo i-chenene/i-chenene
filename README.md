@@ -20,7 +20,7 @@ Open to a research internship from April 2027.
   FER2013 with Maxime Clere-Hamelin. It reaches 73% accuracy on the test set, with 88%
   recall on happy faces but only 56% on angry ones.
 
-<a href="https://github.com/i-chenene/constrained-math"><img src="thumbnails/png/constrained-math.png" width="32%" alt="A curve starts near the answer x = 18 and spirals into a 95% target for the equation 42 + x = 2(12 + x)."></a>
+<a href="https://github.com/i-chenene/constrained-math"><img src="thumbnails/png/constrained-math.png" width="32%" alt="A sheet of paper asks the age problem in French. The words 42, 12, combien and double are highlighted, and each highlight runs to its place in the equation 42 + x = 2(12 + x)."></a>
 <a href="https://github.com/i-chenene/FiLM-VQA"><img src="thumbnails/png/film-vqa.png" width="32%" alt="Lines run from the question 'What color is the cube?' past a sphere and a cylinder to a blue cube. The answer is 'blue'."></a>
 <a href="https://github.com/i-chenene/emotion-recognition"><img src="thumbnails/png/facial-emotion-recognition.png" width="32%" alt="A smiling face goes through a CNN. Four blocks shrink it to a 3 by 3 grid, and the happy face lights up among the five outputs."></a>
 
